@@ -1,0 +1,12 @@
+{
+  "name": "realityguard-ai",
+  "version": "1.0.0",
+  "description": "RealityGuard AI - Media Authenticity Detection",
+  "scripts": {
+    "dev": "concurrently \"python -m uvicorn backend.app:app --reload\" \"cd frontend && npm run dev\"",
+    "install-all": "pip install -r requirements.txt && cd frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
